@@ -1,0 +1,4 @@
+fraud-detection-agent@1.0.0 /Users/johnwilliams/MIT/Courses/C100_2026/FraudDetection
+├── @openai/agents@0.4.7
+└── zod@4.3.6
+

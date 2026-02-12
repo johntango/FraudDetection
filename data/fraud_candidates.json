@@ -1,0 +1,38 @@
+[
+  {
+    "transactionId": "txn_1005",
+    "fraudLikelihoodPercent": 98,
+    "reason": "Very large transfer ($9,100) to a cryptocurrency exchange from an unknown new device and VPN location; strong indicators of account takeover or money laundering.",
+    "detectedAt": "2026-02-12T16:59:24.024Z"
+  },
+  {
+    "transactionId": "txn_1008",
+    "fraudLikelihoodPercent": 95,
+    "reason": "Large purchase ($4,800) of luxury goods from a high-risk international location (Lagos, NG), card-not-present channel, using an unknown device—suspicious for card compromise or account takeover.",
+    "detectedAt": "2026-02-12T16:59:24.024Z"
+  },
+  {
+    "transactionId": "txn_1005",
+    "fraudLikelihoodPercent": 98,
+    "reason": "Very large online transfer ($9,100) to a cryptocurrency exchange using an unknown device and originating from an 'Unknown VPN' location. This is highly indicative of account takeover or money laundering.",
+    "detectedAt": "2026-02-12T17:02:19.232Z"
+  },
+  {
+    "transactionId": "txn_1008",
+    "fraudLikelihoodPercent": 95,
+    "reason": "High-value ($4,800) card-not-present transaction at a luxury goods merchant in Lagos, Nigeria, using a previously unseen device. The account's prior activity was local small retail in Boston, making this location and transaction type highly suspicious.",
+    "detectedAt": "2026-02-12T17:02:19.232Z"
+  },
+  {
+    "transactionId": "txn_1005",
+    "fraudLikelihoodPercent": 95,
+    "reason": "Very large amount ($9,100) transferred to a cryptocurrency exchange using an online transfer from a new device and an 'Unknown VPN' location; this fits common fraud risk patterns including evasion and attempted money laundering.",
+    "detectedAt": "2026-02-12T17:14:26.270Z"
+  },
+  {
+    "transactionId": "txn_1008",
+    "fraudLikelihoodPercent": 97,
+    "reason": "High-value ($4,800) card-not-present purchase for luxury goods processed using an unknown device from Lagos, Nigeria, which is an unusual location and a common fraud destination. The account's recent local transactions further increase geographic inconsistency risk.",
+    "detectedAt": "2026-02-12T17:14:26.270Z"
+  }
+]
